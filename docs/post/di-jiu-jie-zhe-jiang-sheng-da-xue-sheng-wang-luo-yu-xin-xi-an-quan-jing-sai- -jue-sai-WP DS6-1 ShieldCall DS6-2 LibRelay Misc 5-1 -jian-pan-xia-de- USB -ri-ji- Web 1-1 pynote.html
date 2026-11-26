@@ -10,13 +10,13 @@
         let theme = localStorage.getItem("meek_theme") || "light";
         document.documentElement.setAttribute("data-color-mode", theme);
     </script>
-<meta name="description" content="# DS6-1 ShieldCall
+<meta name="description" content="# DS6-1 ShieldCall 100分
 关键 Python 代码逻辑如下
 ```python
     def _mask(kind, value):
         '''部分遮蔽：保留首尾，保留长度特征。">
 <meta property="og:title" content="第九届浙江省大学生网络与信息安全竞赛 决赛WP DS6-1 ShieldCall DS6-2 LibRelay Misc 5-1 键盘侠的 USB 日记 Web 1-1 pynote">
-<meta property="og:description" content="# DS6-1 ShieldCall
+<meta property="og:description" content="# DS6-1 ShieldCall 100分
 关键 Python 代码逻辑如下
 ```python
     def _mask(kind, value):
@@ -91,7 +91,7 @@ body{box-sizing: border-box;min-width: 200px;max-width: 900px;margin: 20px auto;
 </div>
 </div>
     <div id="content">
-<div class="markdown-body" id="postBody"><h1>DS6-1 ShieldCall</h1>
+<div class="markdown-body" id="postBody"><h1>DS6-1 ShieldCall 100分</h1>
 <p>关键 Python 代码逻辑如下</p>
 <div class="highlight highlight-source-python"><pre class="notranslate">    <span class="pl-k">def</span> <span class="pl-en">_mask</span>(<span class="pl-s1">kind</span>, <span class="pl-s1">value</span>):
         <span class="pl-s">"""部分遮蔽：保留首尾，保留长度特征。"""</span>
@@ -105,7 +105,7 @@ body{box-sizing: border-box;min-width: 200px;max-width: 900px;margin: 20px auto;
         <span class="pl-k">if</span> <span class="pl-s1">kind</span> <span class="pl-c1">==</span> <span class="pl-s">"NAME"</span>:
             <span class="pl-k">return</span> <span class="pl-s1">value</span>[<span class="pl-c1">0</span>] <span class="pl-c1">+</span> (<span class="pl-s">"*"</span> <span class="pl-k">if</span> <span class="pl-en">len</span>(<span class="pl-s1">value</span>) <span class="pl-c1">&lt;=</span> <span class="pl-c1">3</span> <span class="pl-k">else</span> <span class="pl-s">"**"</span>) <span class="pl-c1">+</span> (<span class="pl-s1">value</span>[<span class="pl-c1">-</span><span class="pl-c1">1</span>:] <span class="pl-k">if</span> <span class="pl-en">len</span>(<span class="pl-s1">value</span>)<span class="pl-c1">!=</span><span class="pl-c1">2</span> <span class="pl-k">else</span> <span class="pl-s">""</span>)</pre></div>
 <p><a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/6aaf4702-a21d-41b1-8410-28eecd5c0990"><img width="865" height="546" alt="image" src="https://github.com/user-attachments/assets/6aaf4702-a21d-41b1-8410-28eecd5c0990" style="max-width: 100%; height: auto; max-height: 546px;; aspect-ratio: 865 / 546; background-color: var(--bgColor-muted); border-radius: 6px" class="js-gh-image-fallback"></a></p>
-<h1>DS6-2 LibRelay</h1>
+<h1>DS6-2 LibRelay 200分</h1>
 <p>使用 phpStudy 运行 WNMP，将 .sql 文件导入使用 phpmyadmin 进行查询导出为 .csv 文件进行拼接，第一个条件使用 Python+pandas 筛选</p>
 <h2>TICKET_MISSING  票据编号在馆际票据接入归档中不存在</h2>
 <p>赛后记：一开始没想好这个怎么写先写后面的了，后来还读了半天本地的 PostgreSQL 的文档尝试找到能解决问题的 SQL 语句写法，最后这个实在不知道怎么用 SQL 写了，尝试在 Excel 里寻找公式解决问题好像也没有能用的，最后没招了写出来个 $O(n^2)$ 的狗屎 Python 脚本，But it works，csv 文件是用本地 phpStudy 里的 phpMyAdmin 导入 .sql 文件之后两个表分别导出的</p>
@@ -143,12 +143,12 @@ WHERE (`gateway_egress_log`.`field_code` = 'AR-MANUSCRIPT' OR gateway_egress_log
 <span class="pl-k">JOIN</span> key_history <span class="pl-k">ON</span> <span class="pl-c1">key_history</span>.<span class="pl-c1">kid</span><span class="pl-k">=</span><span class="pl-c1">gateway_egress_log</span>.<span class="pl-c1">sign_kid</span>
 <span class="pl-k">WHERE</span> (<span class="pl-s"><span class="pl-pds">`</span>gateway_egress_log<span class="pl-pds">`</span></span>.<span class="pl-s"><span class="pl-pds">`</span>field_code<span class="pl-pds">`</span></span> <span class="pl-k">=</span> <span class="pl-s"><span class="pl-pds">'</span>AR-MANUSCRIPT<span class="pl-pds">'</span></span> <span class="pl-k">OR</span> <span class="pl-c1">gateway_egress_log</span>.<span class="pl-c1">field_code</span> <span class="pl-k">=</span> <span class="pl-s"><span class="pl-pds">'</span>RB-CHAPTER<span class="pl-pds">'</span></span>) <span class="pl-k">AND</span> <span class="pl-c1">gateway_egress_log</span>.<span class="pl-c1">status</span> <span class="pl-k">=</span> <span class="pl-s"><span class="pl-pds">'</span>COMPLETED<span class="pl-pds">'</span></span> <span class="pl-k">AND</span> (<span class="pl-c1">gateway_egress_log</span>.<span class="pl-c1">started_at</span><span class="pl-k">&lt;=</span><span class="pl-c1">key_history</span>.<span class="pl-c1">active_from</span> <span class="pl-k">OR</span> <span class="pl-c1">gateway_egress_log</span>.<span class="pl-c1">started_at</span><span class="pl-k">&gt;=</span><span class="pl-c1">key_history</span>.<span class="pl-c1">active_to</span> <span class="pl-k">OR</span> <span class="pl-c1">key_history</span>.<span class="pl-c1">active_from</span><span class="pl-k">&gt;=</span><span class="pl-c1">key_history</span>.<span class="pl-c1">active_to</span>)</pre></div>
 <p><a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/2f43f5fb-b2e7-48b6-b8a1-c12ad7983080"><img width="865" height="546" alt="image" src="https://github.com/user-attachments/assets/2f43f5fb-b2e7-48b6-b8a1-c12ad7983080" style="max-width: 100%; height: auto; max-height: 546px;; aspect-ratio: 865 / 546; background-color: var(--bgColor-muted); border-radius: 6px" class="js-gh-image-fallback"></a></p>
-<h1>Misc 5-1 键盘侠的 USB 日记</h1>
+<h1>Misc 5-1 键盘侠的 USB 日记 50分</h1>
 <p>将a替换为0，b替换为1，删除所有换行符，使用PuzzleSolver转为二维码，使用PixPin截图识别二维码获得flag</p>
 <p><code class="notranslate">DASCTF{9a37252d-3e8e-4e79-a492-4b488b5c18ad}</code></p>
 <p><a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/35b16ed6-bb76-429a-ac12-5297a20c693b"><img width="332" height="332" alt="image" src="https://github.com/user-attachments/assets/35b16ed6-bb76-429a-ac12-5297a20c693b" style="max-width: 100%; height: auto; max-height: 332px;; aspect-ratio: 332 / 332; background-color: var(--bgColor-muted); border-radius: 6px" class="js-gh-image-fallback"></a></p>
 <p><a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/36d68bb9-0260-4218-b62c-560e30d36b13"><img width="318" height="318" alt="image" src="https://github.com/user-attachments/assets/36d68bb9-0260-4218-b62c-560e30d36b13" style="max-width: 100%; height: auto; max-height: 318px;; aspect-ratio: 318 / 318; background-color: var(--bgColor-muted); border-radius: 6px" class="js-gh-image-fallback"></a></p>
-<h1>Web 1-1 pynote</h1>
+<h1>Web 1-1 pynote 100分</h1>
 <p>使用个人离线知识库中的模板注入获得flag</p>
 <p><code class="notranslate">{{ config.__class__.__init__.__globals__['os'].popen('cat /flag').read() }}</code></p>
 <p><code class="notranslate">DASCTF{27179590609503639600931470308181}</code></p>
